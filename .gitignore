@@ -1,0 +1,20 @@
+# dependencies and build output
+node_modules/
+dist/
+.venv/
+__pycache__/
+.pytest_cache/
+
+# local data: database, secret key and generated reports (never commit these)
+backend/data/
+
+# secrets and local settings
+.env
+.env.*
+!.env.example
+*.key
+*.db
+
+# misc
+*.log
+.DS_Store
